@@ -8,7 +8,7 @@ permissions:
 jobs:
   verify:
     if: github.ref == 'refs/heads/main'
-    uses: RyanTk03/ml_eom_project/.github/workflows/p12-reusable.yml@8db37e0a8f71fc8301e125a0874841f92538cb91
+    uses: RyanTk03/ml_eom_project/.github/workflows/p12-reusable.yml@4938c63a772315a8b92032520edcdc66a1c14683
   promote:
     needs: verify
     if: github.ref == 'refs/heads/main'
